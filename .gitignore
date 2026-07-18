@@ -1,0 +1,42 @@
+# Environment variables (contains API keys — NEVER commit this)
+.env
+.env.*
+
+# Virtual environment
+sementic_search/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+app_backup.py
+*.bak
+
+# Large dataset file (replace with real dataset — see README)
+# embedding_index_3m.json
